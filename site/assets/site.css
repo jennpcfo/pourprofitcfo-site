@@ -246,3 +246,11 @@ footer .wordmark, footer .wordmark:hover{ text-decoration: none; }
   .wordmark .w1{ font-size: 1.05rem; }
   .nav .btn{ padding: 9px 12px; font-size: 0.74rem; }
 }
+
+/* Who it's for: label and caption as prominent as the big figure; the pointer to The Concrete CFO (2026-12-05) */
+.who-eyebrow{ font-size: 1.05rem; letter-spacing: 0.18em; }
+.who-label{ font-size: 1.05rem; color: var(--ink); letter-spacing: 0.08em; }
+.smaller-callout{ margin-top: 28px; padding: 18px 22px; border: 1px solid var(--accent); border-left: 4px solid var(--accent-hi); border-radius: 6px; background: var(--accent-tint); }
+.smaller-callout .sc-q{ margin: 0 0 6px; font-weight: 700; font-size: 1.15rem; color: var(--accent-hi); line-height: 1.4; }
+.smaller-callout .sc-body{ margin: 0; font-size: 1.05rem; color: var(--ink); line-height: 1.6; }
+.smaller-callout a{ color: var(--accent-hi); font-weight: 700; }
