@@ -6,4 +6,4 @@ resources:
 - deployment.yaml
 images:
 - name: ghcr.io/jennpcfo/pourprofitcfo-site
-  newTag: "699195470ef0691bdd4e7e0c965585f70fb491e9"
+  newTag: "e0a83d7ec430bcfd4a6869e2c09d72e56efd14a9"
