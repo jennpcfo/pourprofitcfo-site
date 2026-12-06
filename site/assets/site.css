@@ -254,3 +254,119 @@ footer .wordmark, footer .wordmark:hover{ text-decoration: none; }
 .smaller-callout .sc-q{ margin: 0 0 6px; font-weight: 700; font-size: 1.15rem; color: var(--accent-hi); line-height: 1.4; }
 .smaller-callout .sc-body{ margin: 0; font-size: 1.05rem; color: var(--ink); line-height: 1.6; }
 .smaller-callout a{ color: var(--accent-hi); font-weight: 700; }
+
+/* ===== 2026-12-05 revamp: the home page sells the PROFIT TRANSFORMATION INTENSIVE and MAINTENANCE ===== */
+.big-eyebrow{ font-size: clamp(1.2rem, 2.3vw, 1.65rem); letter-spacing: 0.34em; text-shadow: 0 4px 18px rgba(224,165,30,.25); }
+
+/* opening panel: the Concrete Profit System logo leads */
+.hero-v2 .wrap{ text-align: center; }
+.hero-v2::before{ -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,.5) 45%, transparent 75%);
+                          mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,.5) 45%, transparent 75%); }
+.hero-logo{ display: block; width: min(100%, 760px); height: auto; margin: 0 auto 28px; filter: drop-shadow(0 18px 34px rgba(0,0,0,.7)); }
+.hero-v2 h1{ font-size: clamp(2.5rem, 5.4vw, 4.6rem); margin-top: 14px; }
+.hero-v2 .sub{ margin: 20px auto 0; }
+.hero-v2 .btn-row{ justify-content: center; margin-top: 30px; }
+
+/* the solution: Jenn's paragraph on its own */
+.solution{ text-align: center; }
+.solution-text{ margin: 26px auto 0; max-width: 46ch; font-size: clamp(1.25rem, 2.2vw, 1.7rem); line-height: 1.55; color: var(--ink-soft); }
+.solution-text strong{ color: var(--ink); }
+.solution-text a{ color: var(--accent-hi); text-decoration-color: rgba(255,211,95,.5); text-underline-offset: 4px; }
+
+/* the Intensive: the spotlight of the page */
+.intensive{ background: radial-gradient(ellipse 90% 55% at 50% 0%, rgba(224,165,30,.16), transparent 70%), linear-gradient(180deg, #121414, #0c0d0d);
+  border-block: 1px solid rgba(224,165,30,.35); scroll-margin-top: 70px; }
+.int-head{ text-align: center; }
+.int-head .eyebrow{ font-size: clamp(0.9rem, 1.6vw, 1.1rem); letter-spacing: 0.24em; }
+.int-promise{ margin: 16px auto 0; max-width: 18ch; font-size: clamp(2.6rem, 6vw, 5rem); line-height: 0.95; }
+.int-promise em{ font-style: normal; color: var(--accent-hi); text-shadow: 0 0 28px rgba(255,211,95,.22); }
+.int-head .lede{ margin: 20px auto 0; font-size: clamp(1.08rem, 1.6vw, 1.25rem); }
+.outcomes{ margin-top: 56px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.outcome{ position: relative; padding: 28px 24px 26px; border-radius: 6px; background: linear-gradient(160deg, #23231c, #121414 70%);
+  border: 1px solid rgba(224,165,30,.4); border-top: 4px solid var(--accent-hi); box-shadow: 0 18px 50px rgba(0,0,0,.35); }
+.o-num{ font-family: var(--display); font-weight: 900; font-size: 2.6rem; line-height: 1; color: var(--accent-hi); opacity: .9; }
+.outcome h3{ margin-top: 12px; font-size: clamp(1.35rem, 2vw, 1.65rem); line-height: 1; }
+.outcome p{ margin-top: 12px; color: var(--ink-soft); font-size: 0.97rem; line-height: 1.55; }
+.timeline{ margin: 56px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: relative; }
+.timeline::before{ content: ""; position: absolute; left: 10%; right: 10%; top: 11px; height: 3px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent-deep), var(--accent), var(--accent-hi)); }
+.timeline li{ position: relative; text-align: center; padding-top: 38px; }
+.timeline li::before{ content: ""; position: absolute; top: 2px; left: 50%; width: 21px; height: 21px; margin-left: -10.5px; border-radius: 50%;
+  background: var(--accent-hi); box-shadow: 0 0 0 5px #121414, 0 0 18px rgba(255,211,95,.55); }
+.timeline strong{ display: block; font-family: var(--display); font-weight: 900; font-size: clamp(1.15rem, 1.8vw, 1.45rem); letter-spacing: 0.04em; color: var(--ink); }
+.timeline span{ display: block; margin-top: 4px; color: var(--ink-soft); font-size: 0.95rem; }
+.before-after{ margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.ba{ padding: 28px 30px; border-radius: 6px; }
+.ba-before{ background: #101212; border: 1px solid var(--line); }
+.ba-after{ background: linear-gradient(145deg, #2a210b, #141410 75%); border: 1px solid var(--accent); box-shadow: 0 20px 60px rgba(224,165,30,.12); }
+.ba-label{ font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 1.7rem; letter-spacing: 0.04em; }
+.ba-before .ba-label{ color: var(--ink-faint); }
+.ba-after .ba-label{ color: var(--accent-hi); }
+.ba ul{ margin-top: 16px; display: grid; gap: 12px; }
+.ba li{ display: flex; gap: 12px; align-items: flex-start; font-size: 1.05rem; line-height: 1.45; }
+.ba li svg{ width: 20px; height: 20px; flex: none; margin-top: 2px; }
+.ba-before li{ color: var(--ink-faint); }
+.ba-before li svg{ color: #6d706d; }
+.ba-after li{ color: var(--ink); font-weight: 600; }
+.ba-after li svg{ color: var(--accent-hi); }
+
+/* MAINTENANCE (as Jenn approved it) */
+.ongoing{ margin-top: 56px; padding: clamp(26px, 4vw, 44px); border: 1px solid var(--accent); border-top: 4px solid var(--accent-hi); border-radius: 6px;
+  background: linear-gradient(145deg, #1f1a0e, #121414); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 44px; align-items: start;
+  scroll-margin-top: 90px; }
+.ongoing .num{ font-family: var(--mono); font-size: 0.95rem; font-weight: 600; color: var(--accent-hi); letter-spacing: 0.12em; text-transform: uppercase; }
+.ongoing h3{ margin-top: 12px; font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: 0.03em; line-height: 1; }
+.ongoing .tag{ display: inline-block; margin-top: 12px; font-family: var(--mono); font-size: 0.85rem; font-weight: 600; color: var(--accent-hi); }
+.ongoing-lead{ margin-top: 14px; color: var(--ink); font-size: 1.08rem; line-height: 1.65; }
+.ongoing-list{ margin-top: 4px; }
+.ongoing-list li{ font-size: 1.02rem; color: var(--ink-soft); }
+.ongoing-list strong{ color: var(--ink); }
+.ongoing-seal{ grid-column: 1 / -1; padding-top: 16px; border-top: 1px dashed var(--line); color: var(--ink-soft); font-size: 0.95rem; }
+.ongoing-seal strong{ color: var(--accent-hi); }
+
+/* start smaller: quieter than the Intensive */
+.smaller-grid{ margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.small-card{ background: linear-gradient(145deg, #1a1d1d, #101212); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 5px; padding: 30px 30px 28px; }
+.sc-tag{ font-family: var(--mono); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-hi); }
+.small-card h3{ margin-top: 10px; font-size: clamp(1.8rem, 3vw, 2.4rem); }
+.small-card p{ margin-top: 12px; color: var(--ink-soft); line-height: 1.65; }
+.small-card p strong{ color: var(--ink); }
+.small-card .sc-price{ font-family: var(--mono); font-weight: 600; color: var(--accent-hi); font-size: 0.9rem; }
+.small-card .sc-out{ padding-top: 12px; border-top: 1px dashed var(--line); }
+.sc-link{ display: inline-block; margin-top: 14px; font-weight: 700; color: var(--accent-hi); text-decoration: none; }
+.sc-link:hover{ text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 900px){
+  .outcomes{ grid-template-columns: 1fr 1fr; }
+  .timeline{ grid-template-columns: 1fr; gap: 18px; padding-left: 8px; }
+  .timeline::before{ left: 18px; right: auto; top: 6px; bottom: 6px; width: 3px; height: auto; }
+  .timeline li{ text-align: left; padding: 0 0 0 44px; }
+  .timeline li::before{ left: 8px; top: 2px; margin-left: 0; }
+  .before-after, .smaller-grid, .ongoing{ grid-template-columns: 1fr; }
+}
+@media (max-width: 560px){ .outcomes{ grid-template-columns: 1fr; } }
+/* the Overhead Check's own page */
+.oc-page .oc-card{ margin-top: 26px; background: linear-gradient(145deg, #1a1d1d, #101212); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: 5px; padding: clamp(24px, 4vw, 48px); }
+.oc-grid{ display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 28px 56px; align-items: start; }
+.oc-grid .h2{ margin-top: 0; }
+.oc-price{ margin-top: 24px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
+.oc-price .price{ font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 5vw, 3.6rem); color: var(--accent-hi); line-height: 0.9; }
+.oc-price .price-note{ font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
+.oc-sub{ font-size: 1.4rem; letter-spacing: 0.03em; }
+.oc-sub + .ticks{ margin-bottom: 26px; }
+.oc-credit{ margin-top: 10px; padding-top: 22px; border-top: 1px dashed var(--line); color: var(--ink-soft); }
+.oc-credit strong{ color: var(--accent-hi); }
+.oc-credit a{ color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
+@media (max-width: 900px){ .oc-grid{ grid-template-columns: 1fr; } }
+/* the solution and the Intensive combined (2026-12-05) */
+.int-head .int-lede{ max-width: 60ch; font-size: clamp(1.1rem, 1.7vw, 1.3rem); line-height: 1.65; }
+.int-lede strong{ color: var(--ink); }
+.int-head .big-eyebrow{ font-size: clamp(1.2rem, 2.3vw, 1.65rem); letter-spacing: 0.34em; }
+.int-head .sol-eyebrow{ letter-spacing: 0.22em; line-height: 1.5; }
+.sol-eyebrow span{ white-space: nowrap; }
+/* the sign-up moment after MAINTENANCE (2026-12-05) */
+.signup{ margin-top: 64px; text-align: center; }
+.signup-line{ font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1; color: var(--ink); }
+.signup-btn{ margin-top: 26px; padding: 18px 38px; font-size: 1.15rem; }
+.signup-fine{ margin-top: 14px; }
