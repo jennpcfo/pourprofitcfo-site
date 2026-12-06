@@ -262,7 +262,7 @@ footer .wordmark, footer .wordmark:hover{ text-decoration: none; }
 .hero-v2 .wrap{ text-align: center; }
 .hero-v2::before{ -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,.5) 45%, transparent 75%);
                           mask-image: radial-gradient(ellipse at 50% 40%, #000 0%, rgba(0,0,0,.5) 45%, transparent 75%); }
-.hero-logo{ display: block; width: min(100%, 760px); height: auto; margin: 0 auto 28px; filter: drop-shadow(0 18px 34px rgba(0,0,0,.7)); }
+.hero-logo{ display: block; width: min(100%, 760px); height: auto; margin: 30px auto 4px; filter: drop-shadow(0 18px 34px rgba(0,0,0,.7)); }
 .hero-v2 h1{ font-size: clamp(2.5rem, 5.4vw, 4.6rem); margin-top: 14px; }
 .hero-v2 .sub{ margin: 20px auto 0; }
 .hero-v2 .btn-row{ justify-content: center; margin-top: 30px; }
