@@ -4,11 +4,16 @@
   "use strict";
 
   var BOOK = "https://calendar.app.google/zRN99heED6kefWTYA";
+  // Owners under $1M are The Concrete CFO's (one or two crews): their next step is its free check and Groundwork, not
+  // the Overhead Check (Jenn, 2026-12-09). $1M to $2M keep the Overhead Check, with a pointer for one- or two-crew owners
+  // without books they trust ([[decisions/audience-split-books-and-crews]]).
+  var TCC = "https://theconcretecfo.com";
+  var TCC_UTM = "?utm_source=pourprofitcfo&utm_medium=referral&utm_campaign=slump_test";
 
   // pts: 0 = healthy, 3 = strongest warning sign. sales: yearly sales used for the "each point of margin" arithmetic.
   var QUESTIONS = [
     { q: "About how much does your business bring in a year?", hint: "Total sales, a rough figure is fine.", key: "sales",
-      a: [ { t: "Under $1 million", sales: 750000 }, { t: "$1 million to $2 million", sales: 1500000 },
+      a: [ { t: "Under $1 million", sales: 750000, small: true }, { t: "$1 million to $2 million", sales: 1500000, mid: true },
            { t: "$2 million to $5 million", sales: 3500000 }, { t: "$5 million to $10 million", sales: 7500000 },
            { t: "$10 million to $15 million", sales: 12500000 }, { t: "More than $15 million", sales: 15000000, plus: true } ] },
     { q: "How do you set your prices on a bid?",
@@ -55,7 +60,8 @@
   // Levels by share of the most warning points possible.
   var LEVELS = [
     { upTo: 25, name: "Holding firm",
-      text: "Your answers show good habits: you know your numbers and price from them. The question left is whether the numbers themselves are right, and the Overhead Check confirms it." },
+      text: "Your answers show good habits: you know your numbers and price from them. The question left is whether the numbers themselves are right, and the Overhead Check confirms it.",
+      smallText: "Your answers show good habits: you know your numbers and price from them. The question left is whether the numbers themselves are right." },
     { upTo: 50, name: "Early cracks",
       text: "A few signs your prices may not be keeping up with what it costs to run your business. Small gaps add up fast at your size." },
     { upTo: 75, name: "Slumping",
@@ -159,7 +165,8 @@
     txt.appendChild(el("p", { class: "score-line" }, "SLUMP READING " + pct + " OUT OF 100"));
     top.appendChild(txt);
     card.appendChild(top);
-    card.appendChild(el("p", { class: "what" }, L.text));
+    var small = sales && sales.small;
+    card.appendChild(el("p", { class: "what" }, small && L.smallText ? L.smallText : L.text));
 
     if (signs.length) {
       card.appendChild(el("h3", { class: "r-h" }, signs.length > 3 ? "Your top three warning signs" : "Your warning signs"));
@@ -181,18 +188,33 @@
       m.appendChild(el("p", null, "At " + (sales.plus ? "more than $15 million" : "about " + money(sales.sales)) +
         " in sales, every 1 point of margin your prices miss is about " + money(one) + (sales.plus ? " or more" : "") +
         " a year. A 3-point gap would be about " + money(three) + (sales.plus ? " or more" : "") + " a year."));
-      m.appendChild(el("p", null, "This is simple arithmetic on your sales, not a measure of your business. The Overhead Check finds your real gap."));
+      m.appendChild(el("p", null, "This is simple arithmetic on your sales, not a measure of your business." +
+        (small ? "" : " The Overhead Check finds your real gap.")));
       card.appendChild(m);
     }
 
     var next = el("div", { class: "next" });
     next.appendChild(el("div", { class: "eyebrow" }, "Your next step"));
-    next.appendChild(el("h3", { style: "margin-top:8px" }, "The Overhead Check: $1,500"));
-    next.appendChild(el("p", null, "We compare the margin you're earning with the margin you need, loan payments included, put a dollar figure on the yearly gap, check how your bids are built, and go over your three most important next steps on a 45-minute call with Jenn. Results in 5 business days, and the $1,500 counts toward the PROFIT TRANSFORMATION INTENSIVE if you go further."));
-    var br = el("div", { class: "btn-row" });
-    br.appendChild(el("a", { class: "btn", href: BOOK, target: "_blank", rel: "noopener" }, "Book a free call to get started"));
-    br.appendChild(el("a", { class: "btn btn-ghost", href: "/overhead-check/" }, "What's in the Overhead Check"));
-    next.appendChild(br);
+    if (small) {
+      next.appendChild(el("h3", { style: "margin-top:8px" }, "Start with The Concrete CFO"));
+      next.appendChild(el("p", null, "At your size, the Overhead Check is more than you need. The Concrete CFO is our side for owners with one or two crews: a free 2-minute check that shows what it costs to run your business each day, and Groundwork, your real numbers in one week from your bank and credit card statements."));
+      var bs = el("div", { class: "btn-row" });
+      bs.appendChild(el("a", { class: "btn", href: TCC + "/check" + TCC_UTM }, "Take the free 2-minute check"));
+      bs.appendChild(el("a", { class: "btn btn-ghost", href: TCC + "/groundwork" + TCC_UTM }, "What's in Groundwork"));
+      next.appendChild(bs);
+    } else {
+      next.appendChild(el("h3", { style: "margin-top:8px" }, "The Overhead Check: $1,500"));
+      next.appendChild(el("p", null, "We compare the margin you're earning with the margin you need, loan payments included, put a dollar figure on the yearly gap, check how your bids are built, and go over your three most important next steps on a 45-minute call with Jenn. Results in 5 business days, and the $1,500 counts toward the PROFIT TRANSFORMATION INTENSIVE if you go further."));
+      var br = el("div", { class: "btn-row" });
+      br.appendChild(el("a", { class: "btn", href: BOOK, target: "_blank", rel: "noopener" }, "Book a free call to get started"));
+      br.appendChild(el("a", { class: "btn btn-ghost", href: "/overhead-check/" }, "What's in the Overhead Check"));
+      next.appendChild(br);
+      if (sales && sales.mid) {
+        var p2 = el("p", { style: "margin-top:16px" }, "One or two crews, and no books you trust yet? ");
+        p2.appendChild(el("a", { href: TCC + "/check" + TCC_UTM }, "Start with The Concrete CFO's free check instead."));
+        next.appendChild(p2);
+      }
+    }
     card.appendChild(next);
 
     var again = el("button", { type: "button", class: "linkbtn", style: "margin-top:18px" }, "Take the test again");
