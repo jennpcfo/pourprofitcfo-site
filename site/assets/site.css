@@ -92,10 +92,10 @@ section{ padding-block: clamp(56px, 9vw, 110px); }
 .nav a:not(.btn){ font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--ink-soft); }
 .nav a:not(.btn):hover{ color: var(--accent-hi); }
 .nav .btn{ padding: 10px 16px; font-size: 0.8rem; }
-/* the free Profit Slump Test in the header, next to the Overhead Check (Jenn, 2026-12-09): an outline button that
-   stays on phones, where it shortens to "Free test" */
-.nav .nav-test{ border-color: var(--accent-deep); color: var(--accent-hi); }
+/* the free Profit Slump Test in the header, next to the Overhead Check (Jenn, 2026-12-09): a plain link like the others.
+   On phones, where the other links hide, it stays, as "Free test" */
 .nav .nav-test .short{ display: none; }
+@media (max-width: 900px){ .nav a.nav-test:not(.btn){ display: inline; } }
 
 /* hero */
 .hero{
