@@ -380,3 +380,34 @@ footer .wordmark, footer .wordmark:hover{ text-decoration: none; }
 .signup-line{ font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1; color: var(--ink); }
 .signup-btn{ margin-top: 26px; padding: 18px 38px; font-size: 1.15rem; }
 .signup-fine{ margin-top: 14px; }
+/* the Privacy Policy and Terms of Use pages (binder C.03 wording, 2026-12-10): long reading text, in the same charcoal and gold */
+.legal-page .gold-rule{ margin: 18px 0 0; }
+.legal-page .legal{ margin-top: 30px; max-width: 78ch; }
+.legal p, .legal li{ color: var(--ink-soft); font-size: 1rem; line-height: 1.7; }
+.legal p{ margin-top: 14px; }
+.legal strong{ color: var(--ink); }
+.legal .effective{ margin-top: 0; font-family: var(--mono); font-size: 0.85rem; letter-spacing: 0.06em; color: var(--accent-hi); }
+.legal .effective strong{ color: var(--accent-hi); }
+.legal h2{ margin-top: 44px; font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: 0.03em; line-height: 1.05; scroll-margin-top: 90px; }
+.legal ul{ margin-top: 12px; display: grid; gap: 8px; }
+.legal ul li{ position: relative; padding-left: 22px; }
+.legal ul li::before{ content: ""; position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; background: linear-gradient(135deg, var(--accent-hi), var(--accent-deep)); transform: rotate(45deg); }
+.legal a{ color: var(--accent-hi); text-decoration-color: rgba(255,211,95,.5); text-underline-offset: 3px; }
+.legal-table{ margin-top: 16px; overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; }
+.legal table{ width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 560px; }
+.legal th, .legal td{ padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); line-height: 1.55; }
+.legal thead th{ background: var(--surface-hi); font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-hi); }
+.legal tbody th{ color: var(--ink); font-weight: 700; background: #121414; }
+.legal td{ color: var(--ink-soft); }
+.legal tbody tr:last-child th, .legal tbody tr:last-child td{ border-bottom: 0; }
+@media (max-width: 640px){
+  .legal table{ min-width: 0; }
+  .legal thead{ display: none; }
+  .legal table, .legal tbody, .legal tr, .legal th, .legal td{ display: block; width: 100%; }
+  .legal tbody tr{ border-bottom: 1px solid var(--line); }
+  .legal tbody tr:last-child{ border-bottom: 0; }
+  .legal th, .legal td{ border-bottom: 0; }
+  .legal tbody th{ padding-bottom: 8px; }
+  .legal td{ padding-top: 4px; }
+  .legal td::before{ content: attr(data-label); display: block; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-hi); margin-bottom: 2px; }
+}
